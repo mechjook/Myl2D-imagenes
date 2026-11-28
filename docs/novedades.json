@@ -1,6 +1,36 @@
 {
   "versiones": [
     {
+      "version": "1.3.17",
+      "fecha": "2026-11-27",
+      "notas": [
+        {
+          "titulo": "Reparto de bloqueos",
+          "texto": "Cuando te atacan con varios Aliados, eliges todos los bloqueos en un mismo panel: pinchas un atacante y luego tu bloqueador, y puedes cambiar de idea. No se resuelve nada hasta pulsar \"Confirmar\". Con un solo atacante, elegir ya confirma como antes."
+        },
+        {
+          "titulo": "Quien bloquea a quien",
+          "texto": "Sobre cada atacante ves la miniatura de la carta que lo bloquea (o \"SIN BLOQUEO\"), y sobre cada bloqueador la de su atacante, durante toda la batalla. En partidas online el que ataca lo ve antes de la Guerra de Talismanes; para eso los dos jugadores necesitan esta version."
+        },
+        {
+          "titulo": "Un ataque por turno",
+          "texto": "Ahora declaras todos tus atacantes de una vez. Una vez confirmado el ataque, ningun otro Aliado puede atacar ese turno."
+        },
+        {
+          "titulo": "Bot",
+          "texto": "El bot ahora declara todos sus atacantes de golpe, como tu, en vez de atacar de uno en uno. Su nivel de dificultad sigue igual."
+        },
+        {
+          "titulo": "Cartas nuevas",
+          "texto": "Llegan las ediciones Raciales PB 2026 y Leyendas PB 4.5, con sus imagenes, y las cartas Juicio a los Muertos y 12 promos nuevas. Ya puedes verlas y usarlas en tus mazos."
+        },
+        {
+          "titulo": "Cartas corregidas",
+          "texto": "Atalanta, la Amazona y Pelope ahora son Indestructibles cuando cumples lo que dice su texto. Talos y Brigit no pueden ser desterrados cuando se cumple su condicion, y Kelpie, Prometeo, Mercurio y Lycos solo son imbloqueables cuando su texto lo dice."
+        }
+      ]
+    },
+    {
       "version": "1.3.16",
       "fecha": "2026-11-19",
       "notas": [
@@ -67,7 +97,9 @@
           "texto": "El menu de habilidades y el recuadro de elegir objetivos ya se ven encima de la copia del campo rival, y no quedan tapados. El Chat tambien arranca conectado, salvo que pulses Desconectar."
         }
       ]
-    },
+    }
+  ],
+  "historial": [
     {
       "version": "1.3.14",
       "fecha": "2026-11-15",
@@ -105,9 +137,7 @@
           "texto": "Lady Calvaur ya se puede jugar y meter en un mazo sin tenerla en la Coleccion. Sigue apareciendo en Cartas promo."
         }
       ]
-    }
-  ],
-  "historial": [
+    },
     {
       "version": "1.3.13",
       "fecha": "2026-11-14",
