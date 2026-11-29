@@ -1,6 +1,28 @@
 {
   "versiones": [
     {
+      "version": "1.3.18",
+      "fecha": "2026-11-29",
+      "notas": [
+        {
+          "titulo": "Musica nueva",
+          "texto": "Estrenamos musica orquestal de tema mitologico: \"Despertar del Olimpo\" en la intro, \"Salon de las Leyendas\" en el menu y una pista nueva para las batallas. Los bucles suenan sin cortes."
+        },
+        {
+          "titulo": "Deshacer",
+          "texto": "Ya no se cuelga la partida si pulsas Deshacer en el turno del rival. Ahora Deshacer solo funciona en tu propio turno: en el del rival avisa y se ve apagado, y no se puede deshacer una jugada de un turno anterior."
+        },
+        {
+          "titulo": "Torc Fiain",
+          "texto": "Nueva carta promo: Aliado Sombra de coste 2 y fuerza 3 que puede atacar al entrar. Si danas el castillo rival con el, puedes buscar un Aliado en su mazo y desterrarlo. Se puede usar sin tenerla en la coleccion."
+        },
+        {
+          "titulo": "Promos de libre uso",
+          "texto": "Las promos que no existen en ninguna otra edicion ya se pueden jugar sin tenerlas: Kamose el Guerrero, Sir Launfal, Draco Espino, Dame Tryamour, Oro Feerico, Dioxippe, Soteria, Kyria Minotauro y Dory de Amazona. Las que son reimpresion siguen siendo coleccionables."
+        }
+      ]
+    },
+    {
       "version": "1.3.17",
       "fecha": "2026-11-27",
       "notas": [
@@ -63,7 +85,9 @@
           "texto": "Ahora hacen lo que dice su texto: Voluntad de Caballero, Berserk, Nombrado Escudero, Cuna de Dragon, Marmita Druida, Latigo y Baston, Kiya, Sobek, Espada del Abismo, Excalibur, Totem de Equidna, Corff, Conchobar, Gusano de Limerick, Caldero de la Abundancia, Magia Amatista, Cobra de Cripta, Carnero de Kush, Dario III, Caorthannach, Carmilla y Minotauro."
         }
       ]
-    },
+    }
+  ],
+  "historial": [
     {
       "version": "1.3.15",
       "fecha": "2026-11-17",
@@ -97,9 +121,7 @@
           "texto": "El menu de habilidades y el recuadro de elegir objetivos ya se ven encima de la copia del campo rival, y no quedan tapados. El Chat tambien arranca conectado, salvo que pulses Desconectar."
         }
       ]
-    }
-  ],
-  "historial": [
+    },
     {
       "version": "1.3.14",
       "fecha": "2026-11-15",
