@@ -1,6 +1,28 @@
 {
   "versiones": [
     {
+      "version": "1.3.19",
+      "fecha": "2026-12-06",
+      "notas": [
+        {
+          "titulo": "Lista de prohibidas",
+          "texto": "El constructor de mazos ya usa la lista de Racial Edicion de Diciembre 2026. Quedan prohibidas Marco Antonio, Kobold, Beni Hassam y Cesar Augusto. Taliesin, La Iliada, Berserk, Flechas de Lava y Mineros de Lapislazuli quedan a 1 copia. Melchor y Totem de Nwyre quedan a 2."
+        },
+        {
+          "titulo": "Cartas liberadas",
+          "texto": "Afrodita, Capa de Invisibilidad, Lady Calvaur, Panteon y Daga de Bote vuelven a las 3 copias de siempre. Revisa tus mazos: alguno puede haber quedado ilegal con la lista nueva."
+        },
+        {
+          "titulo": "Mazos rivales",
+          "texto": "Los mazos del bot y de la Torre de Ascension tienen nombres nuevos, como \"Culto de Crom\" o \"Ira del Olimpo\". Tu progreso en la Torre se conserva."
+        },
+        {
+          "titulo": "Sonido",
+          "texto": "Los efectos de sonido se oian bajos y ahora suenan mas fuerte, sobre todo los del menu, que casi no se oian. Los jugadores nuevos empiezan con el volumen general al 100 % y la musica al 70 %. Si ya ajustaste tu volumen, se queda como lo tenias."
+        }
+      ]
+    },
+    {
       "version": "1.3.18",
       "fecha": "2026-11-29",
       "notas": [
@@ -51,7 +73,9 @@
           "texto": "Atalanta, la Amazona y Pelope ahora son Indestructibles cuando cumples lo que dice su texto. Talos y Brigit no pueden ser desterrados cuando se cumple su condicion, y Kelpie, Prometeo, Mercurio y Lycos solo son imbloqueables cuando su texto lo dice."
         }
       ]
-    },
+    }
+  ],
+  "historial": [
     {
       "version": "1.3.16",
       "fecha": "2026-11-19",
@@ -85,9 +109,7 @@
           "texto": "Ahora hacen lo que dice su texto: Voluntad de Caballero, Berserk, Nombrado Escudero, Cuna de Dragon, Marmita Druida, Latigo y Baston, Kiya, Sobek, Espada del Abismo, Excalibur, Totem de Equidna, Corff, Conchobar, Gusano de Limerick, Caldero de la Abundancia, Magia Amatista, Cobra de Cripta, Carnero de Kush, Dario III, Caorthannach, Carmilla y Minotauro."
         }
       ]
-    }
-  ],
-  "historial": [
+    },
     {
       "version": "1.3.15",
       "fecha": "2026-11-17",
